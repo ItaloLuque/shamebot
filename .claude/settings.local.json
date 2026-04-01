@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m pip install python-telegram-bot==20.7 anthropic python-dotenv)",
+      "Bash(python -c \"import telegram; import anthropic; import dotenv; print\\(''All imports OK''\\)\")",
+      "Bash(python -c \"from bot import *; print\\(''bot.py syntax OK''\\)\")",
+      "Bash(python bot.py)",
+      "Bash(python -m pip install --upgrade \"python-telegram-bot\")"
+    ]
+  }
+}
